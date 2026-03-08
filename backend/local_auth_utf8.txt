@@ -1,0 +1,20 @@
+local auth_user:
+{
+  "_id": {
+    "$oid": "6989accf5c3e71b3d37f75bc"
+  },
+  "id": 1,
+  "password": "pbkdf2_sha256$390000$NpghOuuoCu4BfXk79uVpA3$bBdV8C+U/9H67UuMlokDHg7NIw3Yxbb7LBVRfKJESqs=",
+  "last_login": null,
+  "is_superuser": true,
+  "username": "Srimathy",
+  "first_name": "",
+  "last_name": "",
+  "email": "srimathyshanmugavel3@gmail.com",
+  "is_staff": true,
+  "is_active": true,
+  "date_joined": {
+    "$date": 1770630350811
+  }
+}
+

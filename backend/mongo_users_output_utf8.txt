@@ -1,0 +1,32 @@
+auth_user:
+{
+  "_id": {
+    "$oid": "69abaeda11c8adab69aba8ab"
+  },
+  "password": "pbkdf2_sha256$390000$QScHRtGw5yoms5IVJJobHb$i9zWPRAE4SXtncU8lICS6pe7DHch1/dO25iGlZ0krzY=",
+  "last_login": null,
+  "is_superuser": false,
+  "username": "virat@gmail.com",
+  "first_name": "virat",
+  "last_name": "",
+  "email": "virat@gmail.com",
+  "is_staff": false,
+  "is_active": true,
+  "date_joined": {
+    "$date": 1772859097967
+  }
+}
+
+users:
+{
+  "_id": {
+    "$oid": "698f66b9fbf85bb8f6b64eeb"
+  },
+  "username": "asta@gmail.com",
+  "email": "asta@gmail.com",
+  "password_hash": "pbkdf2_sha256$1200000$oMIRZndW97hjAcxx1Mz0d8$OB/5O9FOxPtIqsupmLuCfp/5RrCyP8KWwx3ioaJIA/g=",
+  "name": "asta",
+  "created_at": {
+    "$date": 1771025425836
+  }
+}
